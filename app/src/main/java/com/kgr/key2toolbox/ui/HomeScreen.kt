@@ -68,6 +68,7 @@ val displayScreens = listOf(
     Screen.Dt2w,
     Screen.CallProximitySleep,
     Screen.ExtraDim,
+    Screen.FontPack,
     Screen.Recents,
     Screen.Toolbelt,
     Screen.Gestures,
@@ -148,6 +149,7 @@ private fun DetailHost(screen: Screen, onNavigate: (Screen) -> Unit, onBack: () 
         Screen.AutoFocus -> AutoFocusScreen(onBack)
         Screen.Dt2w -> Dt2wScreen(onBack)
         Screen.ExtraDim -> ExtraDimScreen(onBack)
+        Screen.FontPack -> FontPackScreen(onBack)
         Screen.Recents -> RecentsScreen(onBack)
         Screen.Toolbelt -> ToolbeltScreen(onBack)
         Screen.Gestures -> GesturesScreen(onBack)

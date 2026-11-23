@@ -819,4 +819,22 @@
     <string name="battery_meter_notify">Notificació en directe</string>
     <string name="battery_meter_ma">El corrent es reporta en mA</string>
     <string name="battery_meter_ma_desc">Activa-ho si la potència surt 1000 vegades menor o major del que toca: alguns kernels reporten mil·liamperes on Android espera microamperes.</string>
+
+    <!-- Font Pack -->
+    <string name="title_font_pack">Paquet de tipus de lletra</string>
+    <string name="subtitle_font_pack">Tipus de lletra del sistema a l\'estil BlackBerry des d\'una carpeta del telèfon</string>
+    <string name="font_pack_folder">Carpeta de tipus de lletra: %1$s</string>
+    <string name="font_pack_found">Tipus de lletra trobats a la carpeta: %1$d de %2$d</string>
+    <string name="font_pack_missing">Falten per al tipus de lletra de la interfície: %1$s</string>
+    <string name="font_pack_state_active">Actiu: els tipus de lletra estan muntats</string>
+    <string name="font_pack_state_pending">Preparat: reinicia per aplicar el canvi</string>
+    <string name="font_pack_state_off">No instal·lat</string>
+    <string name="font_pack_state_disabled">Instal·lat però desactivat</string>
+    <string name="font_pack_apply">Aplica els tipus de lletra</string>
+    <string name="font_pack_remove">Treu</string>
+    <string name="font_pack_status_applied">Tipus de lletra preparats. Reinicia per aplicar-los.</string>
+    <string name="font_pack_status_removed">Mòdul tret. Reinicia per tornar als tipus de lletra originals.</string>
+    <string name="font_pack_status_toggled">Canviat. Reinicia per aplicar-ho.</string>
+    <string name="font_pack_status_error">No s\'han pogut aplicar els tipus de lletra: %1$s</string>
+    <string name="desc_font_pack">Guarda en un mòdul una còpia privada dels tipus de lletra del sistema, amb els tipus de lletra BlackBerry de la carpeta afegits, i la munta sobre /system/fonts en arrencar (aquest APatch no munta per si sol els fitxers d\'un mòdul). La configuració de tipus de lletra de la ROM es modifica, no se substitueix. Copia els fitxers .ttf a la carpeta (BBAlphaSans, BBAlphaSansBold i BBAlphaSansItalic són obligatoris; els jocs Condensed, Serif i Mono són opcionals), prem Aplica i reinicia. Necessita uns 100 MB. Si el telèfon no arriba a acabar d\'arrencar dues vegades seguides, el mòdul es desactiva sol; també el pots treure aquí o des de la llista de mòduls.</string>
 </resources>

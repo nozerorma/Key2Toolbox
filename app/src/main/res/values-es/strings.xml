@@ -822,4 +822,22 @@
     <string name="battery_meter_notify">Notificación en vivo</string>
     <string name="battery_meter_ma">La corriente se reporta en mA</string>
     <string name="battery_meter_ma_desc">Actívalo si la potencia sale 1000 veces menor o mayor de lo esperado: algunos kernels reportan miliamperios donde Android espera microamperios.</string>
+
+    <!-- Font Pack -->
+    <string name="title_font_pack">Paquete de fuentes</string>
+    <string name="subtitle_font_pack">Fuentes del sistema al estilo BlackBerry desde una carpeta del teléfono</string>
+    <string name="font_pack_folder">Carpeta de fuentes: %1$s</string>
+    <string name="font_pack_found">Fuentes encontradas en la carpeta: %1$d de %2$d</string>
+    <string name="font_pack_missing">Faltan para la fuente de la interfaz: %1$s</string>
+    <string name="font_pack_state_active">Activo: las fuentes están montadas</string>
+    <string name="font_pack_state_pending">Preparado: reinicia para aplicar el cambio</string>
+    <string name="font_pack_state_off">No instalado</string>
+    <string name="font_pack_state_disabled">Instalado pero desactivado</string>
+    <string name="font_pack_apply">Aplicar fuentes</string>
+    <string name="font_pack_remove">Quitar</string>
+    <string name="font_pack_status_applied">Fuentes preparadas. Reinicia para aplicarlas.</string>
+    <string name="font_pack_status_removed">Módulo quitado. Reinicia para volver a las fuentes originales.</string>
+    <string name="font_pack_status_toggled">Cambiado. Reinicia para aplicarlo.</string>
+    <string name="font_pack_status_error">No se pudieron aplicar las fuentes: %1$s</string>
+    <string name="desc_font_pack">Guarda en un módulo una copia privada de las fuentes del sistema, con las fuentes BlackBerry de la carpeta añadidas, y la monta sobre /system/fonts al arrancar (este APatch no monta por sí solo los archivos de un módulo). La configuración de fuentes de la ROM se parchea, no se sustituye. Copia los archivos .ttf a la carpeta (BBAlphaSans, BBAlphaSansBold y BBAlphaSansItalic son obligatorios; los juegos Condensed, Serif y Mono son opcionales), pulsa Aplicar y reinicia. Necesita unos 100 MB. Si el teléfono no llega a terminar de arrancar dos veces seguidas, el módulo se desactiva solo; también puedes quitarlo aquí o desde la lista de módulos.</string>
 </resources>

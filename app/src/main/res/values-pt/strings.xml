@@ -789,4 +789,22 @@
     <string name="battery_meter_notify">Notificação em direto</string>
     <string name="battery_meter_ma">A corrente é indicada em mA</string>
     <string name="battery_meter_ma_desc">Ative se a potência parecer 1000 vezes demasiado pequena ou grande: alguns kernels indicam miliamperes onde o Android espera microamperes.</string>
+
+    <!-- Font Pack -->
+    <string name="title_font_pack">Pacote de fontes</string>
+    <string name="subtitle_font_pack">Fontes do sistema ao estilo BlackBerry a partir de uma pasta do telefone</string>
+    <string name="font_pack_folder">Pasta de fontes: %1$s</string>
+    <string name="font_pack_found">Fontes encontradas na pasta: %1$d de %2$d</string>
+    <string name="font_pack_missing">Em falta para a fonte da interface: %1$s</string>
+    <string name="font_pack_state_active">Ativo: as fontes estão montadas</string>
+    <string name="font_pack_state_pending">Preparado: reinicie para aplicar a alteração</string>
+    <string name="font_pack_state_off">Não instalado</string>
+    <string name="font_pack_state_disabled">Instalado mas desativado</string>
+    <string name="font_pack_apply">Aplicar fontes</string>
+    <string name="font_pack_remove">Remover</string>
+    <string name="font_pack_status_applied">Fontes preparadas. Reinicie para as aplicar.</string>
+    <string name="font_pack_status_removed">Módulo removido. Reinicie para voltar às fontes originais.</string>
+    <string name="font_pack_status_toggled">Alterado. Reinicie para aplicar.</string>
+    <string name="font_pack_status_error">Não foi possível aplicar as fontes: %1$s</string>
+    <string name="desc_font_pack">Guarda num módulo uma cópia privada das fontes do sistema, com as fontes BlackBerry da pasta adicionadas, e monta-a sobre /system/fonts no arranque (este APatch não monta por si só os ficheiros de um módulo). A configuração de fontes da ROM é alterada, não substituída. Copie os ficheiros .ttf para a pasta (BBAlphaSans, BBAlphaSansBold e BBAlphaSansItalic são obrigatórios; os conjuntos Condensed, Serif e Mono são opcionais), toque em Aplicar e reinicie. São precisos cerca de 100 MB. Se o telefone não chegar a terminar o arranque duas vezes seguidas, o módulo desativa-se sozinho; também o pode remover aqui ou na lista de módulos.</string>
 </resources>

@@ -94,6 +94,10 @@ sealed class Screen(
         R.string.title_extra_dim, R.string.subtitle_extra_dim,
         listOf(AccessType.ROOT)
     )
+    data object FontPack : Screen(
+        R.string.title_font_pack, R.string.subtitle_font_pack,
+        listOf(AccessType.ROOT)
+    )
     data object Recents : Screen(
         R.string.title_recents, R.string.subtitle_recents,
         listOf(AccessType.ROOT)

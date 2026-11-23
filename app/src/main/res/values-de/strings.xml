@@ -815,4 +815,22 @@
     <string name="battery_meter_notify">Live-Benachrichtigung</string>
     <string name="battery_meter_ma">Strom wird in mA gemeldet</string>
     <string name="battery_meter_ma_desc">Aktiviere dies, wenn die Leistung 1000-mal zu klein oder zu groß wirkt: Manche Kernel melden Milliampere, wo Android Mikroampere erwartet.</string>
+
+    <!-- Font Pack -->
+    <string name="title_font_pack">Schriftpaket</string>
+    <string name="subtitle_font_pack">Systemschriften im BlackBerry-Stil aus einem Ordner auf dem Telefon</string>
+    <string name="font_pack_folder">Schriftordner: %1$s</string>
+    <string name="font_pack_found">Im Ordner gefundene Schriften: %1$d von %2$d</string>
+    <string name="font_pack_missing">Für die Oberflächenschrift fehlen: %1$s</string>
+    <string name="font_pack_state_active">Aktiv: Die Schriften sind eingebunden</string>
+    <string name="font_pack_state_pending">Vorbereitet: Neustart, um die Änderung anzuwenden</string>
+    <string name="font_pack_state_off">Nicht installiert</string>
+    <string name="font_pack_state_disabled">Installiert, aber deaktiviert</string>
+    <string name="font_pack_apply">Schriften anwenden</string>
+    <string name="font_pack_remove">Entfernen</string>
+    <string name="font_pack_status_applied">Schriften vorbereitet. Zum Anwenden neu starten.</string>
+    <string name="font_pack_status_removed">Modul entfernt. Neu starten, um zu den Originalschriften zurückzukehren.</string>
+    <string name="font_pack_status_toggled">Geändert. Zum Anwenden neu starten.</string>
+    <string name="font_pack_status_error">Die Schriften konnten nicht angewendet werden: %1$s</string>
+    <string name="desc_font_pack">Legt in einem Modul eine private Kopie der Systemschriften an, ergänzt um die BlackBerry-Schriften aus dem Ordner, und bindet sie beim Start über /system/fonts ein (dieses APatch bindet die Dateien eines Moduls nicht von selbst ein). Die Schriftkonfiguration der ROM wird angepasst, nicht ersetzt. Kopiere die .ttf-Dateien in den Ordner (BBAlphaSans, BBAlphaSansBold und BBAlphaSansItalic sind erforderlich; die Sätze Condensed, Serif und Mono sind optional), tippe auf Anwenden und starte neu. Es werden etwa 100 MB benötigt. Wenn das Telefon zweimal hintereinander den Start nicht beendet, deaktiviert sich das Modul selbst; du kannst es auch hier oder in der Modulliste entfernen.</string>
 </resources>

@@ -815,4 +815,22 @@
     <string name="battery_meter_notify">Notifica in tempo reale</string>
     <string name="battery_meter_ma">La corrente è riportata in mA</string>
     <string name="battery_meter_ma_desc">Attivalo se la potenza sembra 1000 volte troppo bassa o troppo alta: alcuni kernel riportano milliampere dove Android si aspetta microampere.</string>
+
+    <!-- Font Pack -->
+    <string name="title_font_pack">Pacchetto font</string>
+    <string name="subtitle_font_pack">Font di sistema in stile BlackBerry da una cartella del telefono</string>
+    <string name="font_pack_folder">Cartella dei font: %1$s</string>
+    <string name="font_pack_found">Font trovati nella cartella: %1$d su %2$d</string>
+    <string name="font_pack_missing">Mancano per il font dell\'interfaccia: %1$s</string>
+    <string name="font_pack_state_active">Attivo: i font sono montati</string>
+    <string name="font_pack_state_pending">Preparato: riavvia per applicare la modifica</string>
+    <string name="font_pack_state_off">Non installato</string>
+    <string name="font_pack_state_disabled">Installato ma disattivato</string>
+    <string name="font_pack_apply">Applica i font</string>
+    <string name="font_pack_remove">Rimuovi</string>
+    <string name="font_pack_status_applied">Font preparati. Riavvia per applicarli.</string>
+    <string name="font_pack_status_removed">Modulo rimosso. Riavvia per tornare ai font originali.</string>
+    <string name="font_pack_status_toggled">Modificato. Riavvia per applicarlo.</string>
+    <string name="font_pack_status_error">Impossibile applicare i font: %1$s</string>
+    <string name="desc_font_pack">Conserva in un modulo una copia privata dei font di sistema, con i font BlackBerry della cartella aggiunti, e la monta su /system/fonts all\'avvio (questo APatch non monta da solo i file di un modulo). La configurazione dei font della ROM viene modificata, non sostituita. Copia i file .ttf nella cartella (BBAlphaSans, BBAlphaSansBold e BBAlphaSansItalic sono obbligatori; i set Condensed, Serif e Mono sono facoltativi), tocca Applica e riavvia. Servono circa 100 MB. Se il telefono non finisce di avviarsi due volte di fila, il modulo si disattiva da solo; puoi anche rimuoverlo qui o dall\'elenco dei moduli.</string>
 </resources>

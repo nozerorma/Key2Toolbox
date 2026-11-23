@@ -815,4 +815,22 @@
     <string name="battery_meter_notify">Livemelding</string>
     <string name="battery_meter_ma">Stroom wordt gemeld in mA</string>
     <string name="battery_meter_ma_desc">Schakel dit in als het vermogen 1000 keer te klein of te groot lijkt: sommige kernels melden milliampère waar Android microampère verwacht.</string>
+
+    <!-- Font Pack -->
+    <string name="title_font_pack">Lettertypepakket</string>
+    <string name="subtitle_font_pack">Systeemlettertypen in BlackBerry-stijl uit een map op de telefoon</string>
+    <string name="font_pack_folder">Lettertypemap: %1$s</string>
+    <string name="font_pack_found">Gevonden lettertypen in de map: %1$d van %2$d</string>
+    <string name="font_pack_missing">Ontbreken voor het interfacelettertype: %1$s</string>
+    <string name="font_pack_state_active">Actief: de lettertypen zijn gekoppeld</string>
+    <string name="font_pack_state_pending">Voorbereid: herstart om de wijziging toe te passen</string>
+    <string name="font_pack_state_off">Niet geïnstalleerd</string>
+    <string name="font_pack_state_disabled">Geïnstalleerd maar uitgeschakeld</string>
+    <string name="font_pack_apply">Lettertypen toepassen</string>
+    <string name="font_pack_remove">Verwijderen</string>
+    <string name="font_pack_status_applied">Lettertypen voorbereid. Herstart om ze toe te passen.</string>
+    <string name="font_pack_status_removed">Module verwijderd. Herstart om terug te gaan naar de standaardlettertypen.</string>
+    <string name="font_pack_status_toggled">Gewijzigd. Herstart om het toe te passen.</string>
+    <string name="font_pack_status_error">De lettertypen konden niet worden toegepast: %1$s</string>
+    <string name="desc_font_pack">Bewaart in een module een privékopie van de systeemlettertypen, aangevuld met de BlackBerry-lettertypen uit de map, en koppelt die bij het opstarten over /system/fonts (deze APatch koppelt de bestanden van een module niet zelf). De lettertypeconfiguratie van de ROM wordt aangepast, niet vervangen. Kopieer de .ttf-bestanden naar de map (BBAlphaSans, BBAlphaSansBold en BBAlphaSansItalic zijn vereist; de sets Condensed, Serif en Mono zijn optioneel), tik op Toepassen en herstart. Er is ongeveer 100 MB nodig. Als de telefoon twee keer achter elkaar niet klaar is met opstarten, schakelt de module zichzelf uit; je kunt hem ook hier of in de modulelijst verwijderen.</string>
 </resources>

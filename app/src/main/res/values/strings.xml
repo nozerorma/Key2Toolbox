@@ -831,4 +831,22 @@
     <string name="battery_meter_notify">Live notification</string>
     <string name="battery_meter_ma">Current is reported in mA</string>
     <string name="battery_meter_ma_desc">Turn this on if the power looks 1000 times too small or large: some kernels report milliamps where Android expects microamps.</string>
+
+    <!-- Font Pack -->
+    <string name="title_font_pack">Font Pack</string>
+    <string name="subtitle_font_pack">BlackBerry-style system fonts from a folder on the phone</string>
+    <string name="font_pack_folder">Font folder: %1$s</string>
+    <string name="font_pack_found">Fonts found in the folder: %1$d of %2$d</string>
+    <string name="font_pack_missing">Missing for the UI font: %1$s</string>
+    <string name="font_pack_state_active">Active: the fonts are mounted</string>
+    <string name="font_pack_state_pending">Staged: reboot to apply the change</string>
+    <string name="font_pack_state_off">Not installed</string>
+    <string name="font_pack_state_disabled">Installed but disabled</string>
+    <string name="font_pack_apply">Apply fonts</string>
+    <string name="font_pack_remove">Remove</string>
+    <string name="font_pack_status_applied">Fonts staged. Reboot to apply them.</string>
+    <string name="font_pack_status_removed">Module removed. Reboot to go back to the stock fonts.</string>
+    <string name="font_pack_status_toggled">Changed. Reboot to apply it.</string>
+    <string name="font_pack_status_error">Could not apply the fonts: %1$s</string>
+    <string name="desc_font_pack">Keeps a private copy of the system fonts, with the BlackBerry fonts from the folder added, in a module, and mounts it over /system/fonts at boot (this APatch does not mount a module\'s files by itself). The ROM\'s own font configuration is patched, not replaced. Copy the .ttf files to the folder (BBAlphaSans, BBAlphaSansBold and BBAlphaSansItalic are required; the Condensed, Serif and Mono sets are optional), press Apply and reboot. It needs about 100 MB. If the phone fails to finish booting twice in a row, the module disables itself; you can also remove it here or from the module list.</string>
 </resources>

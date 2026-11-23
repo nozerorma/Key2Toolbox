@@ -815,4 +815,22 @@
     <string name="battery_meter_notify">Notification en direct</string>
     <string name="battery_meter_ma">Le courant est donné en mA</string>
     <string name="battery_meter_ma_desc">Activez-le si la puissance semble 1000 fois trop faible ou trop élevée : certains noyaux donnent des milliampères là où Android attend des microampères.</string>
+
+    <!-- Font Pack -->
+    <string name="title_font_pack">Pack de polices</string>
+    <string name="subtitle_font_pack">Polices système de style BlackBerry depuis un dossier du téléphone</string>
+    <string name="font_pack_folder">Dossier de polices : %1$s</string>
+    <string name="font_pack_found">Polices trouvées dans le dossier : %1$d sur %2$d</string>
+    <string name="font_pack_missing">Manquantes pour la police de l\'interface : %1$s</string>
+    <string name="font_pack_state_active">Actif : les polices sont montées</string>
+    <string name="font_pack_state_pending">Préparé : redémarrez pour appliquer le changement</string>
+    <string name="font_pack_state_off">Non installé</string>
+    <string name="font_pack_state_disabled">Installé mais désactivé</string>
+    <string name="font_pack_apply">Appliquer les polices</string>
+    <string name="font_pack_remove">Retirer</string>
+    <string name="font_pack_status_applied">Polices préparées. Redémarrez pour les appliquer.</string>
+    <string name="font_pack_status_removed">Module retiré. Redémarrez pour revenir aux polices d\'origine.</string>
+    <string name="font_pack_status_toggled">Modifié. Redémarrez pour l\'appliquer.</string>
+    <string name="font_pack_status_error">Impossible d\'appliquer les polices : %1$s</string>
+    <string name="desc_font_pack">Conserve dans un module une copie privée des polices du système, avec les polices BlackBerry du dossier ajoutées, et la monte sur /system/fonts au démarrage (cet APatch ne monte pas de lui-même les fichiers d\'un module). La configuration des polices de la ROM est modifiée, pas remplacée. Copiez les fichiers .ttf dans le dossier (BBAlphaSans, BBAlphaSansBold et BBAlphaSansItalic sont obligatoires ; les jeux Condensed, Serif et Mono sont facultatifs), appuyez sur Appliquer et redémarrez. Il faut environ 100 Mo. Si le téléphone ne finit pas de démarrer deux fois de suite, le module se désactive tout seul ; vous pouvez aussi le retirer ici ou depuis la liste des modules.</string>
 </resources>

@@ -2,6 +2,16 @@
 
 All notable changes to Key2 Toolbox are documented here.
 
+## [Unreleased]
+
+### Added
+
+- **Font Pack (Display).** Replaces the system fonts with BlackBerry-style ones taken from `Download/K2TB-fonts` (BBAlphaSans, Bold and Italic are required; the Condensed, Serif and Mono sets are optional). The fonts are not shipped in the APK. It keeps a private copy of `/system/fonts` plus the user's fonts in the `k2tb_fontpack` module and binds it over `/system/fonts` at boot, with the ROM's own `font_fallback.xml` and `fonts.xml` patched in four families (`sans-serif`, `sans-serif-condensed`, `serif`, `monospace`) rather than replaced. Bind mounts because this APatch does not mount a module's `system/` tree. The boot script checks every font a config names before mounting, undoes everything on any failure, and disables the module after two boots that did not finish. Needs about 100 MB.
+
+### Changed
+
+- **Recents: the snapshot cache is no longer dropped after the overlay closes.** Reverts that part of the unlock/memory change: it holds up to 40 bitmaps again and is not cleared on a timer or on `onTrimMemory`. The synchronized access stays.
+
 ## [5.6.0] - 2026-10-31
 
 ### Added
