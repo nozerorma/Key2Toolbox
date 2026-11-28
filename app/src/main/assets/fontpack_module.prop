@@ -1,6 +1,0 @@
-id=k2tb_fontpack
-name=K2TB Font Pack
-version=1.0
-versionCode=1
-author=Key2Toolbox
-description=BlackBerry-style system fonts from a folder on the phone, bind-mounted at boot. Managed via Key2Toolbox. Disables itself after two boots that do not finish.

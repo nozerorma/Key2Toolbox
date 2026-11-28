@@ -18,9 +18,6 @@ accessibility-service status
 - **Adaptive keyboard backlight** daemon 
 - **Keyboard Nav Lock** - stops accidental Back/Home/Recents while typing
 - **Lockscreen PIN on Keyboard** - type your PIN on the physical keyboard
-- **Lockscreen Keyboard Lock** - disable the physical keyboard while the
-  lockscreen is showing, so the D-pad keys can't reach the emergency-call button
-  from a pocket (root; skipped automatically while Lockscreen PIN on Keyboard is on)
 - **Per-App Keyboard Block** - in chosen apps, route physical keys straight
   to the app (for games) by switching to a passthrough IME
 - **Physical Keyboard Fixes** - remap Convenience key to Ctrl (key 110) and
@@ -38,9 +35,6 @@ accessibility-service status
 
 **Display**
 - **Double-Tap to Wake** - (DT2W) Primarily needed for the 4.19 kernel. Setting in Gestures must also be toggled on
-- **Call Proximity Sleep** - force the screen off when the proximity sensor
-  reports "near" during a call, since the ROM's own proximity-screen-off never
-  blanks it on this device (configurable debounce)
 - **Extra Dim** - dim below the system minimum brightness, with an optional
   night schedule
 - **Recents Layout** - Grid, Masonry (standalone snapshot quilt) or Slim List
@@ -66,19 +60,9 @@ accessibility-service status
   activity-recognition block (the package-level appops form silently never
   applies on this ROM), re-asserted at boot, plus background Wi-Fi/Bluetooth
   scanning toggles and guidance for the manual Location Accuracy settings
-- **Denylist Manager** - optional, opt-in unified control for Magisk's
-  DenyList and the Zygisk-Hide module's own per-app config, plus a shortcut
-  into HMA-OSS's manager app
-- **K2ProdFix Settings** - companion page for the `bb-prodfix` Magisk
-  module's `system.prop`/`service.sh` tweaks
-- **LED Notify Colors** - per-app notification LED colors written straight
-  to the LED hardware, bypassing LineageOS's own (inaccurate on this device)
-  notification light color picker
-- **Play Store Tagger** - retag (or untag) installed apps as Play
-  Store-installed, so apps that check the install source stop complaining
 - **Ticker Notifications** - scrolling status-bar banner instead of heads-up
   popups, with per-app / per-category blocklist
-- **ZRAM** - compression algorithm + size (Off / 2GB / 3GB / 4GB) + swappiness selector
+- **ZRAM** - compression algorithm + size (Off / 2GB / 2.5GB / 3GB / 4GB) + swappiness selector
 - **Zygisk Detach** - stop the Play Store force-updating chosen apps, via a
   bundled zygisk-detach module (needs root and Zygisk)
 - **Google TTS Quick Settings tile** - a shade tile that opens the Google
@@ -120,9 +104,14 @@ take effect once that module's mount is active (see each section below).
 The accessibility-service modules only work once **Key2 Toolbox** is enabled
 under Settings → Accessibility - each of their screens shows a banner with a
 direct link there if it isn't. Reinstalling the app resets this, so it needs
-re-enabling after every fresh install. LED Notify Colors has the equivalent
-requirement for Settings → Notifications → Notification access, with its own
-banner.
+re-enabling after every fresh install.
+
+**Features the ROM already has.** Adaptive keyboard backlight, Lockscreen PIN on
+Keyboard and Double-Tap to Wake are provided by the Key2 LineageOS build itself
+(its Settings app, `com.blackberry.settings`). Toolbox looks for those strings
+at runtime (`RomFeatures`) and, when present, hides its own screen, refuses to
+activate its copy, and switches off whatever it had installed (boot scripts and
+the PIN daemon). On a ROM build without them the Toolbox screens appear again.
 
 ## Signing with your existing keystore
 
@@ -187,37 +176,6 @@ native Compose screen.
   are escaped (`'` → `'\''`) before being wrapped in single quotes, since
   this module - unlike most others here - takes free-text user input.
 
-### Denylist Manager (`DenylistController`)
-Unified control for the two hide-lists K2TB can own end-to-end: Magisk's
-DenyList (`magisk --denylist ls/add/rm/status`) and the Zygisk-Hide module's
-own `config.json` (a flat `{ "pkg": true }` map at
-`/data/adb/modules/zygisk-hide/config.json`, read fresh by its companion on
-every app launch - toggling an app off *removes* its key rather than setting
-it `false`).
-- **Master toggle, defaults OFF**: this module only understands Magisk +
-  Zygisk-Hide, not every root/hide combination (FolkPatch, APatch, HMA's own
-  denylist, etc.), so it never touches either backend's state until
-  explicitly enabled. Screens for people using those other setups
-  independently are unaffected either way.
-- **Adding an app denies its full process set**, not just the base package:
-  `declaredProcesses()` enumerates every `android:process` an app declares
-  across its activities/services/providers/receivers via `PackageManager`
-  (requires `QUERY_ALL_PACKAGES`, already granted for Play Store Tagger) and
-  adds all of them to Magisk's DenyList in one toggle. Trimming back to a
-  subset of an app's sub-processes is left to Magisk's own DenyList UI.
-- **HMA-OSS is intentionally NOT integrated directly.** Its live config
-  lives at a randomized `/data/misc/hide_my_applist_<suffix>/config.json`
-  path with a real nested schema (hook items, templates) and is designed to
-  be written through a Binder IPC interface rather than as a stable on-disk
-  format - too fragile to build against directly. Instead this screen just
-  launches HMA-OSS's own manager app
-  (`org.frknkrc44.hma_oss/...ui.activity.MainActivity`) for that piece.
-- Warns inline if Magisk isn't detected, if Magisk's DenyList *enforcement*
-  is globally off (edits would silently do nothing), or if Zygisk-Hide isn't
-  installed, rather than assuming a particular root setup is present.
-- Enabled apps (denied on either backend) sort to the top of the list,
-  re-sorting live on toggle rather than waiting for the next full refresh.
-
 ### Double-Tap to Wake (`Dt2wController`)
 - Toggles the `wake_gesture` sysfs node on the main touchscreen
   (`synaptics_dsx_2.7`, I2C 4-0070).
@@ -243,30 +201,6 @@ which means Key2 Toolbox must be granted root. If `su` is missing or denied, the
 tap fails silently. The tile is declared `ACTIVE_TILE=false` and always shows as
 inactive (it is a launcher, not a toggle), so it needs no state or listener beyond
 `onStartListening` / `onClick`.
-
-### K2ProdFix Settings (`K2PFController`)
-Companion page for the `bb-prodfix` Magisk module (gated behind detection at
-`/data/adb/modules/bb-prodfix/` - the screen shows "Checking for bb-prodfix
-module…" then either the toggles or a not-installed message). Reads/writes
-`system.prop` and `service.sh` inside that module's directory directly, no
-separate persistence layer needed since the module's own boot scripts apply
-them:
-- **BlackBerry device identity** - a `ro.product.*` block across
-  `system`/`system_ext`/`odm`/`vendor`/`vendor_dlkm` partitions.
-- **Bluetooth A2DP offload** - also applied live via `setprop` immediately,
-  since those are `persist.*`/mutable props.
-- **Higher volume steps**, **SurfaceFlinger triple buffering**, **background
-  app limit** - each a small tagged prop block, added/removed by marker
-  comment so re-toggling doesn't duplicate lines.
-- **Swappiness** - not a boolean like the others but a numeric value patched
-  into the `sysctl -w vm.swappiness=` line in `service.sh` (applied live too);
-  the screen also reads `ZramController.isPersisted()` to flag if Key2
-  Toolbox's own ZRAM module is already managing swappiness, so the two don't
-  fight over the same setting.
-- All `system.prop`/`service.sh` rewrites go through `printf '%s' > file`
-  with `'` escaped as `'\''`, to avoid shell-quoting breakage on the prop
-  values. `ro.*` prop changes need a reboot to take effect; everything else
-  in this screen is live.
 
 ### Keyboard backlight (`KbdLightController`)
 - This script is a persistent loop, not a one-shot config, so "enabled" =
@@ -299,75 +233,6 @@ The service recomputes the desired button state (`reconcileNav()`) whenever
 an accessibility event fires or any of the three prefs change, and always
 re-enables the buttons in `onUnbind`/`onDestroy` so a crash or disable never
 leaves them stuck off.
-
-### LED Notify Colors (`LedNotifyManager` + `LedNotifyListenerService`)
-Per-app notification LED colors, written directly to the LED class sysfs
-nodes via root - bypassing LineageOS's own per-app notification light color
-picker, whose color quantization doesn't match this device's actual LED
-hardware (arbitrary RGB gets snapped to the nearest color in a lookup table
-that's wrong for this kernel). Apps that set their own light color via
-`NotificationChannel.setLightColor()` (e.g. WhatsApp) skip that broken layer
-and come out correct, which is the same path this module takes.
-- **Detection** (`LedNotifyManager.detectMode`): probes for either a
-  "separate" RGB layout (`/sys/class/leds/red|green|blue/brightness`) or a
-  combined "multicolor" layout (`/sys/class/leds/rgb/multi_intensity`),
-  caching whichever is found; if neither exists, the screen shows a warning
-  instead of silently no-opping every write.
-- **Blinking is done in software**, not via the kernel's `timer` trigger:
-  this device's LED driver doesn't register a generic Linux `timer` trigger
-  at all (confirmed via `cat /sys/class/leds/red/trigger`, whose available
-  list is entirely fixed hardware triggers - `rfkill-*`, `flash*_trigger`,
-  `battery-*`, etc. - with no `timer` among them), so writing `timer` to
-  that node is silently rejected. `LedNotifyListenerService` instead
-  alternates `LedNotifyManager.setColor()`/`off()` on a coroutine timer,
-  scheduled against a fixed-rate clock (`nextTick += period`) rather than a
-  plain `delay(period)` after each write, so root-shell latency doesn't
-  compound into drift over time. **Every write - blink phases, one-shot UI
-  test-previews, `recompute()` itself - is serialized through a single
-  dedicated thread**, since `LedNotifyManager`'s writes are blocking, not
-  suspending; on a multi-threaded dispatcher, cancelling an old blink loop
-  couldn't interrupt it mid-write, so two loops could briefly race on the
-  same LED (this produced the intermittent stuck-on/stuck-off/flicker
-  pattern seen in earlier betas). **A partial wake lock is held for the
-  duration of an active blink**, since Doze mode suspends CPU timing
-  precision once the screen is off, the device is on battery, and it's
-  been idle a while - which was independently causing the same
-  stuck/flicker symptoms even after the concurrency fix.
-- **`LedNotifyListenerService`** (a `NotificationListenerService`, requires
-  Settings → Notifications → Notification access) recomputes the LED state
-  from scratch on every notification post/remove rather than tracking deltas,
-  so it self-corrects if an event is ever missed.
-- **Multiple active notifications**: "Show only the most recent" (default)
-  lets whichever managed notification posted last own the LED outright;
-  "Cycle through colors" walks through every distinct active color in turn,
-  each getting its own on/off blink (green, off, blue, off, ...) at the
-  configured flash length, since software blinking can't natively chain
-  more than one color the way a hardware trigger might.
-- **Flash length** is configurable (250ms/500ms/1s/2s, default 500ms) and
-  governs both the on/off blink phases and how long each color holds during
-  cycling.
-- **Screen-on suppression**: off by default (the LED only fires while the
-  screen is off), overridable per the "Flash while screen is on" toggle,
-  tracked via a `BroadcastReceiver` on `ACTION_SCREEN_ON`/`ACTION_SCREEN_OFF`
-  registered in `onListenerConnected`.
-- **Respects Do Not Disturb** (on by default, "Respect Do Not Disturb"
-  toggle to opt out): since this module bypasses LineageOS's own
-  notification-light pipeline entirely, it never automatically inherited any
-  suppression applied through that pipeline - including a LOS Mode
-  configured to enable DND. `recompute()` now checks
-  `NotificationManager.getCurrentInterruptionFilter()` directly instead, so
-  the LED honors DND regardless of what triggered it (manual toggle,
-  schedule, or a LOS Mode). A `BroadcastReceiver` on
-  `ACTION_INTERRUPTION_FILTER_CHANGED` stops an in-progress blink as soon as
-  DND engages, rather than waiting for the next notification event - the
-  LED goes dark within one flash-length interval (default 500ms) of DND
-  turning on, not instantly.
-- Per-app colors and all of the above settings live in their own
-  `led_notify` SharedPreferences file, keyed by `color_<packageName>`.
-- For any app managed here, its own in-app LED color setting (and/or
-  LineageOS's per-app override) should be left unset - otherwise both the
-  system's lights service and this module end up racing to write the same
-  physical LED.
 
 ### Lockscreen PIN on Keyboard (`Key2AccessibilityService`)
 Ported from nozerorma/key2-tweaks. No root needed. While the keyguard is
@@ -432,25 +297,6 @@ check `requiresReboot()` before showing/hiding a "reboot needed" prompt.
 Status display for both toggles reads back the live keylayout file for
 whichever mode/path applies, separately from whether the change is
 persisted/staged.
-
-### Play Store Tagger (`PlayStoreTaggerManager`)
-Retags (or untags) already-installed apps as Play Store-installed, for apps
-that check their own install source and refuse to run/update otherwise.
-Extracted from a standalone app of the same name
-([kgr17/PlayStoreTagger](https://github.com/kgr17/PlayStoreTagger)), with
-changes mirrored back manually between the two.
-- **Tag / Untag mode**: switching to Untag flips the default filter from
-  "Non-Play" to "All" so already-tagged apps are visible to reverse.
-- Resolves each app's APK path(s) via `pm path`; a single APK goes through
-  a plain `pm install -i com.android.vending --dont-kill -r`, while
-  split/multi-APK installs go through the full session flow
-  (`pm install-create` → `pm install-write` per split, sized via `stat`, →
-  `pm install-commit`, with `pm install-abandon` on any failed write).
-  Untagging re-runs the same flow with no `-i` flag.
-- Filter chips: **Non-Play** (default) / **All**, plus a **System** toggle
-  to include system packages. Search box, per-app checkboxes, running app
-  count, and a scrollable log panel that streams each `pm` command's output
-  live during a batch operation.
 
 ### Wireless ADB (`WirelessAdbController`)
 - User enters a port; **persist** installs `assets/adb_wireless_template.sh`

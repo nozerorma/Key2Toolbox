@@ -89,12 +89,6 @@
     <string name="subtitle_performance">Assouplit la mise à l\'échelle du CPU et les seuils de boost de saisie</string>
     <string name="title_dt2w">Double-tap pour réveiller</string>
     <string name="subtitle_dt2w">Réveille l\'écran d\'un double appui</string>
-    <string name="title_play_store_tagger">Play Store Tagger</string>
-    <string name="subtitle_play_store_tagger">Retague les applis comme installées via le Play Store</string>
-    <string name="title_k2pf">Réglages BBProdFix</string>
-    <string name="subtitle_k2pf">Gérer les réglages du module k2prodfix</string>
-    <string name="title_led_notify">Couleurs LED de notification</string>
-    <string name="subtitle_led_notify">Couleurs de LED de notification par appli</string>
     <string name="title_extra_dim">Extra Dim</string>
     <string name="subtitle_extra_dim">Assombrit sous le minimum système, avec une plage nocturne optionnelle</string>
     <string name="title_telemetry">Blocage global de la télémétrie</string>
@@ -228,64 +222,6 @@
     <string name="wireless_adb_enable_apply">Activer / Appliquer</string>
     <string name="status_wireless_adb_enabled">ADB sans fil activé sur le port %1$d. Persisté : %2$s.</string>
     <string name="status_wireless_adb_disabled">ADB sans fil désactivé.</string>
-    <string name="tagger_loading_apps">Chargement des applis…</string>
-    <string name="tagger_no_root">Accès root non disponible. Accordez le root à Key2 Toolbox et réessayez.</string>
-    <string name="tagger_error">Erreur : %1$s</string>
-    <string name="tagger_verb_tagged">tagué(s)</string>
-    <string name="tagger_verb_untagged">détagué(s)</string>
-    <string name="tagger_verb_tag">Taguer</string>
-    <string name="tagger_verb_untag">Détaguer</string>
-    <string name="tagger_done">Terminé — %1$d %2$s</string>
-    <string name="tagger_done_with_failures">Terminé — %1$d %2$s, %3$d échec(s)</string>
-    <string name="tagger_back_to_list">Retour à la liste</string>
-    <string name="tagger_confirm_tag_desc">Définir l\'installateur sur com.android.vending pour %1$d applis sélectionnées ?</string>
-    <string name="tagger_confirm_untag_desc">Effacer le tag d\'installateur pour %1$d applis sélectionnées ? Elles apparaîtront comme installées manuellement.</string>
-    <string name="tagger_confirm_title">%1$s %2$d applis</string>
-    <string name="tagger_tag_as_play_store">Taguer comme Play Store</string>
-    <string name="tagger_remove_tag">Retirer le tag</string>
-    <string name="tagger_filter_non_play">Non-Play</string>
-    <string name="tagger_filter_all">Toutes</string>
-    <string name="tagger_filter_system">Système</string>
-    <string name="tagger_select_all">Tout sélectionner</string>
-    <string name="tagger_count">%1$d applis</string>
-    <string name="tagger_count_with_selection">%1$d applis · %2$d sélectionnée(s)</string>
-    <string name="tagger_action_tag">Taguer %1$d applis comme Play Store</string>
-    <string name="tagger_action_untag">Détaguer %1$d applis (effacer l\'installateur)</string>
-    <string name="tagger_no_match">Aucune appli ne correspond à \"%1$s\"</string>
-    <string name="tagger_all_already_tagged">Toutes les applis sont déjà taguées comme installées via le Play Store.</string>
-    <string name="tagger_no_apps_found">Aucune appli trouvée.</string>
-    <string name="tagger_tagging_progress">Marquage %1$d/%2$d : %3$s</string>
-    <string name="k2pf_checking">Recherche du module bb-prodfix…</string>
-    <string name="k2pf_not_installed">Le module bb-prodfix (BBProdFix) n\'est pas installé.</string>
-    <string name="k2pf_install_instructions">Installez le module Magisk/APatch BBProdFix pour accéder à ces réglages. Une fois installé, revenez ici pour gérer ses réglages.</string>
-    <string name="k2pf_intro">Gérez ici les réglages du module BBProdFix. Les modifications des propriétés système nécessitent un redémarrage pour prendre effet.</string>
-    <string name="k2pf_identity_title">Identité BlackBerry de l\'appareil</string>
-    <string name="k2pf_identity_desc">Force les propriétés ro.product.* vers les valeurs BlackBerry (brand=blackberry, model=KEY2, manufacturer=BlackBerry). Requis par certaines applis spécifiques à BB pour vérifier qu\'elles fonctionnent bien sur un Key2. Votre ROM les définit peut-être déjà correctement.</string>
-    <string name="k2pf_a2dp_title">Déport A2DP Bluetooth</string>
-    <string name="k2pf_a2dp_desc">Déplace le traitement audio Bluetooth vers le DSP. Améliore la qualité audio et l\'autonomie avec des écouteurs BT. Les propriétés persistées s\'appliquent en direct ; un redémarrage de la pile audio peut être nécessaire.</string>
-    <string name="k2pf_volume_steps_title">Paliers de volume étendus</string>
-    <string name="k2pf_volume_steps_desc">14 paliers de volume d\'appel et 30 paliers de volume média au lieu des valeurs par défaut d\'Android (7 et 15).</string>
-    <string name="k2pf_triple_buffer_title">Triple mise en mémoire tampon SurfaceFlinger</string>
-    <string name="k2pf_triple_buffer_desc">Permet à SurfaceFlinger de conserver 3 tampons d\'image au lieu de 2. Peut réduire les saccades sous charge GPU.</string>
-    <string name="k2pf_bg_app_limit_title">Limite d\'applis en arrière-plan (60)</string>
-    <string name="k2pf_bg_app_limit_desc">Indique au gestionnaire de processus Qualcomm d\'autoriser jusqu\'à 60 applis en arrière-plan avant de les arrêter. Android stock est bien plus agressif.</string>
-    <string name="k2pf_reboot_required">Redémarrage requis</string>
-    <string name="k2pf_swappiness_owned_by_zram">Key2 Toolbox gère la swappiness via le module ZRAM. La swappiness de BBProdFix est désactivée — configurez-la dans l\'écran ZRAM.</string>
-    <string name="k2pf_swappiness_current">Valeur actuelle dans service.sh de BBProdFix : %1$s. Les changements s\'appliquent au prochain démarrage.</string>
-    <string name="k2pf_swappiness_conservative">60 — Conservateur (recommandé)</string>
-    <string name="k2pf_swappiness_balanced">80 — Équilibré</string>
-    <string name="k2pf_swappiness_aggressive">100 — Agressif</string>
-    <string name="desc_led_notify">Assigne une couleur LED brute par appli, écrite directement sur le matériel LED - ceci contourne le sélecteur de couleur de notification propre à LineageOS, dont les couleurs ne sont pas fidèles sur cet appareil. Nécessite le root et l\'accès aux notifications.</string>
-    <string name="led_notify_no_root">Root non disponible - les écritures LED échoueront.</string>
-    <string name="led_notify_no_led_device">Aucun périphérique LED pris en charge trouvé sur cette ROM/ce noyau.</string>
-    <string name="led_notify_enable">Activer LED Notify</string>
-    <string name="led_notify_flash_while_on">Clignoter écran allumé</string>
-    <string name="led_notify_flash_while_on_desc">Désactivé par défaut - la LED se désactive déjà d\'elle-même une fois l\'écran allumé, puisque vous le regardez de toute façon.</string>
-    <string name="led_notify_flash_length">Durée du clignotement</string>
-    <string name="led_notify_multiple_active">Lorsque plusieurs notifications sont actives</string>
-    <string name="led_notify_most_recent">Afficher uniquement la plus récente</string>
-    <string name="led_notify_cycle_colors">Alterner entre les couleurs</string>
-    <string name="led_notify_assigned_count">%1$d applis sur %2$d ont une couleur assignée</string>
     <string name="extra_dim_activated">Extra Dim activé</string>
     <string name="status_extra_dim_activated">Assombrissement supplémentaire activé.</string>
     <string name="status_extra_dim_deactivated">Assombrissement supplémentaire désactivé.</string>
@@ -386,8 +322,6 @@
     <string name="subtitle_chat_composer">Entrée envoie, Alt+Entrée insère un saut de ligne dans les applis de chat</string>
     <string name="title_adblock">AdBlock</string>
     <string name="subtitle_adblock">Blocage des pubs et traqueurs basé sur un fichier hosts sans modification système</string>
-    <string name="title_denylist">Gestionnaire de Denylist</string>
-    <string name="subtitle_denylist">Gérer ensemble la DenyList de Magisk et Zygisk-Hide</string>
     <string name="title_location_idle">Désactivation auto de la localisation</string>
     <string name="subtitle_location_idle">Coupe la localisation en cas d\'inactivité</string>
     <string name="subtitle_battery_usage">Estimation de batterie par appli, lue depuis le modèle d\'énergie natif</string>
@@ -479,31 +413,8 @@
     <string name="adblock_update_status_error">Erreur : %1$s</string>
 
     <!-- Denylist Manager -->
-    <string name="denylist_manage_title">Gérer depuis K2TB</string>
-    <string name="denylist_manage_desc">Ajoute/retire des applis de la DenyList de Magisk et de la config de Zygisk-Hide ensemble. Laissez désactivé si vous les gérez indépendamment (FolkPatch, APatch, HMA, etc.) - K2TB ne touchera à aucune des deux listes tant que ceci n\'est pas activé.</string>
-    <string name="denylist_no_magisk">Magisk non détecté - seul Zygisk-Hide sera géré ici.</string>
-    <string name="denylist_magisk_not_enforced">L\'application de la DenyList de Magisk est actuellement DÉSACTIVÉE globalement - les interrupteurs ci-dessous ajouteront/retireront quand même des entrées, mais elles ne prendront effet qu\'une fois l\'application activée dans Magisk.</string>
-    <string name="denylist_no_zygisk_hide">Zygisk-Hide non détecté - seule la DenyList de Magisk sera gérée ici.</string>
-    <string name="denylist_hma_title">HMA-OSS</string>
-    <string name="denylist_hma_desc">Le masquage de la liste d\'applis, le masquage des réglages et l\'usurpation de la source d\'installation sont gérés séparément dans l\'appli de HMA-OSS.</string>
-    <string name="denylist_open">Ouvrir</string>
-    <string name="denylist_magisk_label">Magisk</string>
-    <string name="denylist_zygisk_hide_label">Zygisk-Hide</string>
-    <string name="denylist_disabled_hint">Activez \"%1$s\" ci-dessus pour voir et modifier votre liste d\'applis.</string>
 
     <!-- LED Notify Colors -->
-    <string name="led_notify_respect_dnd">Respecter Ne pas déranger</string>
-    <string name="led_notify_respect_dnd_desc">Activé par défaut. Supprime la LED chaque fois que le mode Ne pas déranger est activé.</string>
-    <string name="led_notify_respect_battery_saver">Respecter l\'économiseur de batterie</string>
-    <string name="led_notify_respect_battery_saver_desc">Activé par défaut. Supprime la LED chaque fois que l\'économiseur de batterie est actif.</string>
-    <string name="led_notify_ack">Accusé de réception des notifications</string>
-    <string name="led_notify_ack_desc">Désactivé par défaut. Évite de refaire clignoter les notifications que vous avez déjà vues sur l\'écran de verrouillage.</string>
-    <string name="led_notify_min_importance">Importance minimale pour allumer la LED</string>
-    <string name="led_notify_min_importance_desc">Modifiez ce réglage si vous avez des allumages fantômes de la LED - probablement dus à des conversations en sourdine.</string>
-    <string name="led_notify_importance_any">Toute importance</string>
-    <string name="led_notify_importance_low">Basse et au-dessus</string>
-    <string name="led_notify_importance_default">Par défaut et au-dessus</string>
-    <string name="led_notify_importance_high">Haute uniquement</string>
 
     <!-- Settings tab (wave 2) -->
     <string name="settings_backup_restore">Sauvegarde et restauration</string>
@@ -525,7 +436,6 @@
     <string name="settings_backup_module_pin_keyboard">Clavier PIN</string>
     <string name="settings_backup_module_nav_lock">Verrouillage navigation</string>
     <string name="settings_backup_module_ime_block">ImeBlock</string>
-    <string name="settings_backup_module_led_notify">LED Notify</string>
     <string name="settings_backup_module_zram">ZRAM</string>
     <string name="settings_backup_module_adblock">AdBlock</string>
 
@@ -680,18 +590,6 @@
     <string name="gestures_sys_back_off">Désactiver le geste Retour du système sous cette bande</string>
     <string name="gestures_sys_back_off_desc">Le geste Retour du système (navigation par gestes) part du même bord et se déclenche en même temps que cette bande. Tant que la bande est à l\'écran, sa sensibilité de ce côté est mise à 0, et votre valeur est rétablie dès qu\'elle disparaît (écran de verrouillage, apps exclues, service arrêté). Gardez une action Retour sur la bande, ou un autre moyen de revenir en arrière.</string>
     <string name="recents_slim_blur_hint">L\'arrière-plan est une image floutée de l\'écran, prise à l\'ouverture des récents.</string>
-    <string name="title_call_proximity_sleep">Veille par proximité en appel</string>
-    <string name="subtitle_call_proximity_sleep">Éteindre l\'écran par proximité pendant les appels</string>
-    <string name="desc_call_proximity_sleep">L\'extinction d\'écran par proximité de PowerManager ne fonctionne pas sur cet appareil : l\'application Téléphone détecte correctement proche et éloigné, mais l\'écran ne s\'éteint jamais pendant un appel. Cette fonction force la mise en veille directement lorsque le capteur indique « proche » pendant le délai choisi, de sorte que le téléphone contre l\'oreille éteint de façon fiable l\'écran et le clavier au lieu de les laisser actifs.</string>
-    <string name="call_proximity_sleep_debounce_label">Délai avant de forcer la veille</string>
-    <string name="status_call_proximity_sleep_enabled">Veille par proximité en appel activée. Délai : %1$d ms.</string>
-    <string name="status_call_proximity_sleep_disabled">Veille par proximité en appel désactivée.</string>
-    <string name="title_pocket_kbd_lock">Verrouillage du clavier sur l\'écran de verrouillage</string>
-    <string name="subtitle_pocket_kbd_lock">Désactiver le clavier physique lorsque l\'appareil est verrouillé</string>
-    <string name="desc_pocket_kbd_lock">Désactive le clavier physique tant que l\'écran de verrouillage est affiché. Les touches directionnelles de ce clavier peuvent déplacer le focus sur l\'écran de verrouillage et activer l\'élément sélectionné, y compris le bouton d\'appel d\'urgence, sans toucher l\'écran, ce qui peut déclencher un appel accidentel depuis une poche. Nécessite root.</string>
-    <string name="pocket_kbd_lock_pin_keyboard_note">Ignoré automatiquement tant que « Code PIN de verrouillage sur le clavier » est activé, afin que vous ne soyez jamais privé de votre propre méthode de déverrouillage.</string>
-    <string name="status_pocket_kbd_lock_enabled">Verrouillage du clavier sur l\'écran de verrouillage activé.</string>
-    <string name="status_pocket_kbd_lock_disabled">Verrouillage du clavier sur l\'écran de verrouillage désactivé.</string>
     <string name="desc_zygisk_detach">Détache les applis choisies du Play Store pour qu\'il cesse de les mettre à jour malgré votre réglage de mise à jour automatique. L\'activation installe le module zygisk-detach (un hook Zygisk sur libbinder) ; choisissez ci-dessous les applis à détacher. La désactivation coupe le module mais conserve votre liste. Nécessite le root et Zygisk. L\'installation, l\'activation ou la désactivation du module prend effet au démarrage, tandis que les modifications de la liste s\'appliquent dès que le Play Store redémarre.</string>
     <string name="recents_slim_appearance_section">Apparence</string>
     <string name="recents_slim_scrim_color">Couleur de l\'arrière-plan</string>
@@ -817,20 +715,14 @@
     <string name="battery_meter_ma_desc">Activez-le si la puissance semble 1000 fois trop faible ou trop élevée : certains noyaux donnent des milliampères là où Android attend des microampères.</string>
 
     <!-- Font Pack -->
-    <string name="title_font_pack">Pack de polices</string>
-    <string name="subtitle_font_pack">Polices système de style BlackBerry depuis un dossier du téléphone</string>
-    <string name="font_pack_folder">Dossier de polices : %1$s</string>
-    <string name="font_pack_found">Polices trouvées dans le dossier : %1$d sur %2$d</string>
-    <string name="font_pack_missing">Manquantes pour la police de l\'interface : %1$s</string>
-    <string name="font_pack_state_active">Actif : les polices sont montées</string>
-    <string name="font_pack_state_pending">Préparé : redémarrez pour appliquer le changement</string>
-    <string name="font_pack_state_off">Non installé</string>
-    <string name="font_pack_state_disabled">Installé mais désactivé</string>
-    <string name="font_pack_apply">Appliquer les polices</string>
-    <string name="font_pack_remove">Retirer</string>
-    <string name="font_pack_status_applied">Polices préparées. Redémarrez pour les appliquer.</string>
-    <string name="font_pack_status_removed">Module retiré. Redémarrez pour revenir aux polices d\'origine.</string>
-    <string name="font_pack_status_toggled">Modifié. Redémarrez pour l\'appliquer.</string>
-    <string name="font_pack_status_error">Impossible d\'appliquer les polices : %1$s</string>
-    <string name="desc_font_pack">Conserve dans un module une copie privée des polices du système, avec les polices BlackBerry du dossier ajoutées, et la monte sur /system/fonts au démarrage (cet APatch ne monte pas de lui-même les fichiers d\'un module). La configuration des polices de la ROM est modifiée, pas remplacée. Copiez les fichiers .ttf dans le dossier (BBAlphaSans, BBAlphaSansBold et BBAlphaSansItalic sont obligatoires ; les jeux Condensed, Serif et Mono sont facultatifs), appuyez sur Appliquer et redémarrez. Il faut environ 100 Mo. Si le téléphone ne finit pas de démarrer deux fois de suite, le module se désactive tout seul ; vous pouvez aussi le retirer ici ou depuis la liste des modules.</string>
+    <string name="mglru_title">MGLRU (Multi-Gen LRU)</string>
+    <string name="desc_mglru">Multi-Generational LRU est un algorithme de récupération de pages plus récent, rétroporté sur ce noyau, censé mieux choisir ce qui est évincé quand la mémoire manque. La ROM le laisse désactivé car son effet sur les performances et la batterie n\'a pas été évalué ; on ne sait pas qu\'il casse quoi que ce soit. Le choix est stocké dans persist.vendor.key2.mglru.enabled, appliqué immédiatement et conservé après redémarrage.</string>
+    <string name="mglru_live_state">État du noyau : %1$s</string>
+    <string name="mglru_state_on">Activé</string>
+    <string name="mglru_state_off">Désactivé</string>
+    <string name="status_mglru_on">MGLRU activé.</string>
+    <string name="status_mglru_off">MGLRU désactivé.</string>
+    <string name="status_mglru_failed">Le noyau n\'a pas accepté le changement.</string>
+    <string name="recents_grid_anim_title">Vitesse de l\'animation des Récents</string>
+    <string name="recents_grid_anim_desc">Durée des animations des Récents en pourcentage de la normale ; moins c\'est plus rapide. Met à l\'échelle la durée des animateurs du lanceur (ouvrir les Récents, lancer et fermer des applis depuis ceux-ci) en plus de l\'échelle d\'animation du système. S\'applique à la prochaine ouverture des Récents.</string>
 </resources>

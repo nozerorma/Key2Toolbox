@@ -28,7 +28,7 @@ import java.util.Locale
 
 /**
  * Exports/imports K2TB's SharedPreferences-backed modules ("key2tweaks",
- * "led_notify", "ticker_notifications") plus root-persisted script state
+ * "ticker_notifications") plus root-persisted script state
  * (ZRAM, BtIdle, LocationIdle, Extra Dim's night schedule, Global Telemetry
  * Block), to/from a single JSON document via Storage Access Framework Uris.
  *
@@ -50,8 +50,7 @@ import java.util.Locale
  *   "exported_at": "2026-08-27T22:10:00Z",
  *   "prefs": {
  *     "key2tweaks": { "someKey": {"type": "boolean", "value": true}, ... },
- *     "led_notify": { "otherKey": {"type": "int", "value": 42}, ... },
- *     "ticker_notifications": { "enabled": {"type": "boolean", "value": true}, ... }
+ * *     "ticker_notifications": { "enabled": {"type": "boolean", "value": true}, ... }
  *   },
  *   "zram": { "size_mb": 3072, "algorithm": "zstd", "swappiness": 60 },
  *   "adblock": {
@@ -84,7 +83,6 @@ object SettingsBackup {
         PIN_KEYBOARD(R.string.settings_backup_module_pin_keyboard),
         NAV_LOCK(R.string.settings_backup_module_nav_lock),
         IME_BLOCK(R.string.settings_backup_module_ime_block),
-        LED_NOTIFY(R.string.settings_backup_module_led_notify),
         ZRAM(R.string.settings_backup_module_zram),
         AD_BLOCK(R.string.settings_backup_module_adblock),
         CALCULATOR(R.string.title_calculator),
@@ -143,7 +141,6 @@ object SettingsBackup {
     ) + GestureSettings.allKeys().associateWith { BackupModule.GESTURES }
 
     private const val KEY2TWEAKS_PREFS = "key2tweaks"
-    private const val LED_NOTIFY_PREFS = "led_notify"
     private const val TICKER_PREFS = "ticker_notifications"
 
     // Mirrors TickerSettings' own (private) KEY_ENABLED - restoring this key needs
@@ -198,18 +195,7 @@ object SettingsBackup {
             prefsJson.put(KEY2TWEAKS_PREFS, key2tweaksJson)
         }
 
-        // led_notify: whole file is one module, included entirely or not at all.
-        if (BackupModule.LED_NOTIFY in modules) {
-            val ledPrefs = context.getSharedPreferences(LED_NOTIFY_PREFS, Context.MODE_PRIVATE)
-            val ledJson = JSONObject()
-            for ((key, value) in ledPrefs.all) {
-                val entry = prefValueToJson(value) ?: continue
-                ledJson.put(key, entry)
-            }
-            prefsJson.put(LED_NOTIFY_PREFS, ledJson)
-        }
-
-        // ticker_notifications: whole file is one module, same shape as led_notify.
+        // ticker_notifications: whole file is one module, one JSON object of typed entries.
         if (BackupModule.TICKER_NOTIFICATIONS in modules) {
             val tickerPrefs = context.getSharedPreferences(TICKER_PREFS, Context.MODE_PRIVATE)
             val tickerJson = JSONObject()
@@ -373,22 +359,6 @@ object SettingsBackup {
             }
             if (BackupModule.BATTERY_METER in modules && key2tweaksJson.has(BatteryMeterController.KEY_ENABLED)) {
                 runCatching { BatteryMeterController.sync(context) }
-            }
-        }
-
-        // led_notify: whole file is one module.
-        if (BackupModule.LED_NOTIFY in modules) {
-            val ledJson = prefsJson.optJSONObject(LED_NOTIFY_PREFS)
-            if (ledJson != null) {
-                val prefs = context.getSharedPreferences(LED_NOTIFY_PREFS, Context.MODE_PRIVATE)
-                val editor = prefs.edit()
-                val keys = ledJson.keys()
-                while (keys.hasNext()) {
-                    val key = keys.next()
-                    val entry = ledJson.getJSONObject(key)
-                    if (applyPrefEntry(editor, key, entry)) restoredKeys++
-                }
-                editor.apply()
             }
         }
 

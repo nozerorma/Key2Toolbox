@@ -1,7 +1,6 @@
 <resources>
     <string name="app_name">Key2 Toolbox</string>
     <!-- Names shown for the two notification listeners in Settings > Notification access -->
-    <string name="service_label_led_notify">Key2 Toolbox: LED Notify</string>
     <string name="service_label_ticker">Key2 Toolbox: Ticker</string>
     <string name="accessibility_description">Enables Nav Lock (stops accidental Back/Home/Recents while typing), lockscreen PIN entry on the physical keyboard, and the system-wide audio EQ.</string>
 
@@ -92,12 +91,6 @@
     <string name="subtitle_performance">Relax CPU scaling and input boost thresholds</string>
     <string name="title_dt2w">Double-Tap to Wake</string>
     <string name="subtitle_dt2w">Wake screen with a double tap</string>
-    <string name="title_play_store_tagger">Play Store Tagger</string>
-    <string name="subtitle_play_store_tagger">Retag apps as Play Store installs</string>
-    <string name="title_k2pf">BBProdFix Settings</string>
-    <string name="subtitle_k2pf">Manage k2prodfix module tweaks</string>
-    <string name="title_led_notify">LED Notify Colors</string>
-    <string name="subtitle_led_notify">Per-app notification LED colors</string>
     <string name="title_extra_dim">Extra Dim</string>
     <string name="subtitle_extra_dim">Dim below the system minimum, with an optional night schedule</string>
     <string name="title_recents">Recents Layout</string>
@@ -235,64 +228,6 @@
     <string name="wireless_adb_enable_apply">Enable / Apply</string>
     <string name="status_wireless_adb_enabled">Wireless ADB enabled on port %1$d. Persisted: %2$s.</string>
     <string name="status_wireless_adb_disabled">Wireless ADB disabled.</string>
-    <string name="tagger_loading_apps">Loading apps…</string>
-    <string name="tagger_no_root">Root access not available. Grant root to Key2 Toolbox and try again.</string>
-    <string name="tagger_error">Error: %1$s</string>
-    <string name="tagger_verb_tagged">tagged</string>
-    <string name="tagger_verb_untagged">untagged</string>
-    <string name="tagger_verb_tag">Tag</string>
-    <string name="tagger_verb_untag">Untag</string>
-    <string name="tagger_done">Done — %1$d %2$s</string>
-    <string name="tagger_done_with_failures">Done — %1$d %2$s, %3$d failed</string>
-    <string name="tagger_back_to_list">Back to list</string>
-    <string name="tagger_confirm_tag_desc">Set installer to com.android.vending for %1$d selected apps?</string>
-    <string name="tagger_confirm_untag_desc">Clear installer tag for %1$d selected apps? They will show as sideloaded.</string>
-    <string name="tagger_confirm_title">%1$s %2$d apps</string>
-    <string name="tagger_tag_as_play_store">Tag as Play Store</string>
-    <string name="tagger_remove_tag">Remove tag</string>
-    <string name="tagger_filter_non_play">Non-Play</string>
-    <string name="tagger_filter_all">All</string>
-    <string name="tagger_filter_system">System</string>
-    <string name="tagger_select_all">Select all</string>
-    <string name="tagger_count">%1$d apps</string>
-    <string name="tagger_count_with_selection">%1$d apps · %2$d selected</string>
-    <string name="tagger_action_tag">Tag %1$d apps as Play Store</string>
-    <string name="tagger_action_untag">Untag %1$d apps (clear installer)</string>
-    <string name="tagger_no_match">No apps match \"%1$s\"</string>
-    <string name="tagger_all_already_tagged">All apps are already tagged as Play Store installed.</string>
-    <string name="tagger_no_apps_found">No apps found.</string>
-    <string name="tagger_tagging_progress">Tagging %1$d/%2$d: %3$s</string>
-    <string name="k2pf_checking">Checking for bb-prodfix module…</string>
-    <string name="k2pf_not_installed">The bb-prodfix (BBProdFix) module is not installed.</string>
-    <string name="k2pf_install_instructions">Install the BBProdFix Magisk/APatch module to access these settings. Once installed, return here to manage its tweaks.</string>
-    <string name="k2pf_intro">Manage BBProdFix module settings here. Changes to system props require a reboot to take effect.</string>
-    <string name="k2pf_identity_title">BlackBerry Device Identity</string>
-    <string name="k2pf_identity_desc">Forces ro.product.* props to BlackBerry values (brand=blackberry, model=KEY2, manufacturer=BlackBerry). Required by some BB-specific apps to verify they\'re running on a Key2. Your ROM may already set these correctly.</string>
-    <string name="k2pf_a2dp_title">Bluetooth A2DP Offload</string>
-    <string name="k2pf_a2dp_desc">Moves Bluetooth audio processing to the DSP. Improves audio quality and battery life on BT headphones. Persist props apply live; audio stack restart may be needed.</string>
-    <string name="k2pf_volume_steps_title">Extended Volume Steps</string>
-    <string name="k2pf_volume_steps_desc">14 call volume steps and 30 media volume steps instead of the Android defaults (7 and 15).</string>
-    <string name="k2pf_triple_buffer_title">SurfaceFlinger Triple Buffering</string>
-    <string name="k2pf_triple_buffer_desc">Allows SurfaceFlinger to hold 3 frame buffers instead of 2. Can reduce jank under GPU load.</string>
-    <string name="k2pf_bg_app_limit_title">Background App Limit (60)</string>
-    <string name="k2pf_bg_app_limit_desc">Tells the Qualcomm process manager to allow up to 60 background apps before killing them. Stock Android is much more aggressive.</string>
-    <string name="k2pf_reboot_required">Reboot required</string>
-    <string name="k2pf_swappiness_owned_by_zram">Key2 Toolbox is managing swappiness via the ZRAM module. BBProdFix swappiness is disabled — configure it in the ZRAM screen.</string>
-    <string name="k2pf_swappiness_current">Current value in BBProdFix service.sh: %1$s. Changes apply on next boot.</string>
-    <string name="k2pf_swappiness_conservative">60 — Conservative (recommended)</string>
-    <string name="k2pf_swappiness_balanced">80 — Balanced</string>
-    <string name="k2pf_swappiness_aggressive">100 — Aggressive</string>
-    <string name="desc_led_notify">Assign a raw LED color per app, written straight to the LED hardware - this bypasses LineageOS\'s own notification light color picker, whose colors don\'t come out accurate on this device. Needs root and notification access.</string>
-    <string name="led_notify_no_root">Root not available - LED writes will fail.</string>
-    <string name="led_notify_no_led_device">No supported LED device found on this ROM/kernel.</string>
-    <string name="led_notify_enable">Enable LED Notify</string>
-    <string name="led_notify_flash_while_on">Flash while screen is on</string>
-    <string name="led_notify_flash_while_on_desc">Off by default - the LED already suppresses itself once the screen is on, since you\'re looking at it anyway.</string>
-    <string name="led_notify_flash_length">Flash length</string>
-    <string name="led_notify_multiple_active">When multiple notifications are active</string>
-    <string name="led_notify_most_recent">Show only the most recent</string>
-    <string name="led_notify_cycle_colors">Cycle through colors</string>
-    <string name="led_notify_assigned_count">%1$d of %2$d apps have a color assigned</string>
     <string name="extra_dim_activated">Extra Dim Activated</string>
     <string name="status_extra_dim_activated">Extra Dimming activated.</string>
     <string name="status_extra_dim_deactivated">Extra Dimming deactivated.</string>
@@ -403,8 +338,6 @@
     <string name="subtitle_chat_composer">Enter sends, Alt+Enter newline in chat apps</string>
     <string name="title_adblock">AdBlock</string>
     <string name="subtitle_adblock">Systemless hosts-based ad &amp; tracker blocking</string>
-    <string name="title_denylist">Denylist Manager</string>
-    <string name="subtitle_denylist">Manage Magisk DenyList and Zygisk-Hide together</string>
     <string name="title_location_idle">Auto-disable Location</string>
     <string name="subtitle_location_idle">Turn off Location when idle</string>
     <string name="subtitle_battery_usage">Per-app battery estimate, read from the native power model</string>
@@ -496,31 +429,8 @@
     <string name="adblock_update_status_error">Error: %1$s</string>
 
     <!-- Denylist Manager -->
-    <string name="denylist_manage_title">Manage from K2TB</string>
-    <string name="denylist_manage_desc">Adds/removes apps from Magisk\'s DenyList and Zygisk-Hide\'s config together. Leave off if you manage these independently (FolkPatch, APatch, HMA, etc.) - K2TB won\'t touch either list unless this is on.</string>
-    <string name="denylist_no_magisk">Magisk not detected - only Zygisk-Hide will be managed here.</string>
-    <string name="denylist_magisk_not_enforced">Magisk\'s DenyList enforcement is currently OFF globally - toggles below will still add/remove entries, but they won\'t take effect until enforcement is turned on in Magisk.</string>
-    <string name="denylist_no_zygisk_hide">Zygisk-Hide not detected - only Magisk\'s DenyList will be managed here.</string>
-    <string name="denylist_hma_title">HMA-OSS</string>
-    <string name="denylist_hma_desc">App-list hiding, settings hiding, and install-source spoofing are managed separately in HMA-OSS\'s own app.</string>
-    <string name="denylist_open">Open</string>
-    <string name="denylist_magisk_label">Magisk</string>
-    <string name="denylist_zygisk_hide_label">Zygisk-Hide</string>
-    <string name="denylist_disabled_hint">Turn on \"%1$s\" above to see and edit your app list.</string>
 
     <!-- LED Notify Colors -->
-    <string name="led_notify_respect_dnd">Respect Do Not Disturb</string>
-    <string name="led_notify_respect_dnd_desc">On by default. Suppresses the LED whenever DND is enabled.</string>
-    <string name="led_notify_respect_battery_saver">Respect Battery Saver</string>
-    <string name="led_notify_respect_battery_saver_desc">On by default. Suppresses the LED whenever battery saver is active.</string>
-    <string name="led_notify_ack">Notification Acknowledgement</string>
-    <string name="led_notify_ack_desc">Off by default. Skips re-blinking notifications you\'ve already seen on the lock screen.</string>
-    <string name="led_notify_min_importance">Minimum importance to light the LED</string>
-    <string name="led_notify_min_importance_desc">Change this setting if you are having phantom LED light ups - likely due to muted chats.</string>
-    <string name="led_notify_importance_any">Any importance</string>
-    <string name="led_notify_importance_low">Low and above</string>
-    <string name="led_notify_importance_default">Default and above</string>
-    <string name="led_notify_importance_high">High only</string>
 
     <!-- Settings tab (wave 2) -->
     <string name="settings_backup_restore">Backup &amp; Restore</string>
@@ -543,7 +453,6 @@
     <string name="settings_backup_module_pin_keyboard">PIN Keyboard</string>
     <string name="settings_backup_module_nav_lock">Nav Lock</string>
     <string name="settings_backup_module_ime_block">ImeBlock</string>
-    <string name="settings_backup_module_led_notify">LED Notify</string>
     <string name="settings_backup_module_zram">ZRAM</string>
     <string name="settings_backup_module_adblock">AdBlock</string>
 
@@ -665,20 +574,8 @@
     <string name="status_zygisk_detach_denylist_removed">Play Store removed from the DenyList and stopped. It loads the hook the next time it starts.</string>
 
     <!-- Call Proximity Force-Sleep -->
-    <string name="title_call_proximity_sleep">Call Proximity Sleep</string>
-    <string name="subtitle_call_proximity_sleep">Force screen off on proximity during calls</string>
-    <string name="desc_call_proximity_sleep">PowerManager\'s own proximity-screen-off handling is broken on this device - the dialer detects near/far correctly, but the screen never actually blanks during a call. This forces the screen to sleep directly once the sensor reports \"near\" for the chosen debounce window, so holding the phone to your ear reliably sleeps the screen and keyboard instead of leaving both live.</string>
-    <string name="call_proximity_sleep_debounce_label">Debounce before forcing sleep</string>
-    <string name="status_call_proximity_sleep_enabled">Call proximity sleep enabled. Debounce: %1$d ms.</string>
-    <string name="status_call_proximity_sleep_disabled">Call proximity sleep disabled.</string>
 
     <!-- Pocket Keyboard Lock -->
-    <string name="title_pocket_kbd_lock">Lockscreen Keyboard Lock</string>
-    <string name="subtitle_pocket_kbd_lock">Disable the physical keyboard while locked</string>
-    <string name="desc_pocket_kbd_lock">Disables the physical keyboard while the lockscreen is showing. The D-pad keys on this keyboard can navigate focus on the lockscreen and activate whatever\'s focused - including the emergency-call button - with no touchscreen involvement, which can trigger an accidental call from a pocket. Needs root.</string>
-    <string name="pocket_kbd_lock_pin_keyboard_note">Automatically skipped while \"Lockscreen PIN on Keyboard\" is enabled, so you\'re never locked out of your own unlock method.</string>
-    <string name="status_pocket_kbd_lock_enabled">Lockscreen keyboard lock enabled.</string>
-    <string name="status_pocket_kbd_lock_disabled">Lockscreen keyboard lock disabled.</string>
 
     <string name="toolbelt_statusbar_choose">Choose apps</string>
     <string name="toolbelt_statusbar_apps_count">%1$d selected of %2$d apps</string>
@@ -833,20 +730,14 @@
     <string name="battery_meter_ma_desc">Turn this on if the power looks 1000 times too small or large: some kernels report milliamps where Android expects microamps.</string>
 
     <!-- Font Pack -->
-    <string name="title_font_pack">Font Pack</string>
-    <string name="subtitle_font_pack">BlackBerry-style system fonts from a folder on the phone</string>
-    <string name="font_pack_folder">Font folder: %1$s</string>
-    <string name="font_pack_found">Fonts found in the folder: %1$d of %2$d</string>
-    <string name="font_pack_missing">Missing for the UI font: %1$s</string>
-    <string name="font_pack_state_active">Active: the fonts are mounted</string>
-    <string name="font_pack_state_pending">Staged: reboot to apply the change</string>
-    <string name="font_pack_state_off">Not installed</string>
-    <string name="font_pack_state_disabled">Installed but disabled</string>
-    <string name="font_pack_apply">Apply fonts</string>
-    <string name="font_pack_remove">Remove</string>
-    <string name="font_pack_status_applied">Fonts staged. Reboot to apply them.</string>
-    <string name="font_pack_status_removed">Module removed. Reboot to go back to the stock fonts.</string>
-    <string name="font_pack_status_toggled">Changed. Reboot to apply it.</string>
-    <string name="font_pack_status_error">Could not apply the fonts: %1$s</string>
-    <string name="desc_font_pack">Keeps a private copy of the system fonts, with the BlackBerry fonts from the folder added, in a module, and mounts it over /system/fonts at boot (this APatch does not mount a module\'s files by itself). The ROM\'s own font configuration is patched, not replaced. Copy the .ttf files to the folder (BBAlphaSans, BBAlphaSansBold and BBAlphaSansItalic are required; the Condensed, Serif and Mono sets are optional), press Apply and reboot. It needs about 100 MB. If the phone fails to finish booting twice in a row, the module disables itself; you can also remove it here or from the module list.</string>
+    <string name="mglru_title">MGLRU (Multi-Gen LRU)</string>
+    <string name="desc_mglru">Multi-Generational LRU is a newer page-reclaim algorithm backported to this kernel, meant to improve what gets evicted when memory is low. The ROM leaves it off because its effect on performance and battery has not been assessed; it is not known to break anything. The choice is stored in persist.vendor.key2.mglru.enabled, applied immediately and kept across reboots.</string>
+    <string name="mglru_live_state">Kernel state: %1$s</string>
+    <string name="mglru_state_on">On</string>
+    <string name="mglru_state_off">Off</string>
+    <string name="status_mglru_on">MGLRU enabled.</string>
+    <string name="status_mglru_off">MGLRU disabled.</string>
+    <string name="status_mglru_failed">The kernel did not accept the change.</string>
+    <string name="recents_grid_anim_title">Overview animation speed</string>
+    <string name="recents_grid_anim_desc">Length of the Overview animations as a percentage of normal; lower is faster. It scales the launcher\'s animator duration (opening Overview, launching and dismissing apps there) on top of the system animator scale. Applies the next time Overview opens.</string>
 </resources>

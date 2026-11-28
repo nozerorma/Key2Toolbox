@@ -89,12 +89,6 @@
     <string name="subtitle_performance">Verruim CPU-schaling en input-boost-drempels</string>
     <string name="title_dt2w">Double-Tap to Wake</string>
     <string name="subtitle_dt2w">Wek het scherm met een dubbele tik</string>
-    <string name="title_play_store_tagger">Play Store Tagger</string>
-    <string name="subtitle_play_store_tagger">Markeer apps opnieuw als Play Store-installaties</string>
-    <string name="title_k2pf">BBProdFix-instellingen</string>
-    <string name="subtitle_k2pf">Beheer k2prodfix-moduleaanpassingen</string>
-    <string name="title_led_notify">LED-meldingskleuren</string>
-    <string name="subtitle_led_notify">LED-meldingskleuren per app</string>
     <string name="title_extra_dim">Extra dimmen</string>
     <string name="subtitle_extra_dim">Dim onder het systeemminimum, met optioneel nachtschema</string>
     <string name="title_telemetry">Globale telemetrieblokkade</string>
@@ -228,64 +222,6 @@
     <string name="wireless_adb_enable_apply">Inschakelen / Toepassen</string>
     <string name="status_wireless_adb_enabled">Draadloze ADB ingeschakeld op poort %1$d. Bewaard: %2$s.</string>
     <string name="status_wireless_adb_disabled">Draadloze ADB uitgeschakeld.</string>
-    <string name="tagger_loading_apps">Apps laden…</string>
-    <string name="tagger_no_root">Roottoegang niet beschikbaar. Geef Key2 Toolbox root en probeer het opnieuw.</string>
-    <string name="tagger_error">Fout: %1$s</string>
-    <string name="tagger_verb_tagged">gemarkeerd</string>
-    <string name="tagger_verb_untagged">markering verwijderd</string>
-    <string name="tagger_verb_tag">Markeren</string>
-    <string name="tagger_verb_untag">Markering verwijderen</string>
-    <string name="tagger_done">Klaar — %1$d %2$s</string>
-    <string name="tagger_done_with_failures">Klaar — %1$d %2$s, %3$d mislukt</string>
-    <string name="tagger_back_to_list">Terug naar lijst</string>
-    <string name="tagger_confirm_tag_desc">Installatiebron instellen op com.android.vending voor %1$d geselecteerde apps?</string>
-    <string name="tagger_confirm_untag_desc">Installatiemarkering wissen voor %1$d geselecteerde apps? Ze worden dan als sideloaded weergegeven.</string>
-    <string name="tagger_confirm_title">%1$s %2$d apps</string>
-    <string name="tagger_tag_as_play_store">Markeren als Play Store</string>
-    <string name="tagger_remove_tag">Markering verwijderen</string>
-    <string name="tagger_filter_non_play">Niet-Play</string>
-    <string name="tagger_filter_all">Alle</string>
-    <string name="tagger_filter_system">Systeem</string>
-    <string name="tagger_select_all">Alles selecteren</string>
-    <string name="tagger_count">%1$d apps</string>
-    <string name="tagger_count_with_selection">%1$d apps · %2$d geselecteerd</string>
-    <string name="tagger_action_tag">%1$d apps markeren als Play Store</string>
-    <string name="tagger_action_untag">%1$d apps markering verwijderen (installatiebron wissen)</string>
-    <string name="tagger_no_match">Geen apps komen overeen met \"%1$s\"</string>
-    <string name="tagger_all_already_tagged">Alle apps zijn al gemarkeerd als Play Store-installaties.</string>
-    <string name="tagger_no_apps_found">Geen apps gevonden.</string>
-    <string name="tagger_tagging_progress">Markeren %1$d/%2$d: %3$s</string>
-    <string name="k2pf_checking">Controleren op bb-prodfix-module…</string>
-    <string name="k2pf_not_installed">De bb-prodfix (BBProdFix)-module is niet geïnstalleerd.</string>
-    <string name="k2pf_install_instructions">Installeer de BBProdFix Magisk-/APatch-module om toegang te krijgen tot deze instellingen. Kom hierna terug om de aanpassingen te beheren.</string>
-    <string name="k2pf_intro">Beheer hier de BBProdFix-module-instellingen. Wijzigingen aan systeemproperties vereisen een herstart om van kracht te worden.</string>
-    <string name="k2pf_identity_title">BlackBerry-apparaatidentiteit</string>
-    <string name="k2pf_identity_desc">Forceert ro.product.*-properties naar BlackBerry-waarden (brand=blackberry, model=KEY2, manufacturer=BlackBerry). Vereist door sommige BB-specifieke apps om te verifiëren dat ze op een Key2 draaien. Je ROM stelt dit mogelijk al correct in.</string>
-    <string name="k2pf_a2dp_title">Bluetooth A2DP-offload</string>
-    <string name="k2pf_a2dp_desc">Verplaatst Bluetooth-audioverwerking naar de DSP. Verbetert de geluidskwaliteit en accuduur bij BT-koptelefoons. Persist-properties gelden meteen; herstart van de audiostack kan nodig zijn.</string>
-    <string name="k2pf_volume_steps_title">Uitgebreide volumestappen</string>
-    <string name="k2pf_volume_steps_desc">14 belvolumestappen en 30 mediavolumestappen in plaats van de Android-standaarden (7 en 15).</string>
-    <string name="k2pf_triple_buffer_title">SurfaceFlinger Triple Buffering</string>
-    <string name="k2pf_triple_buffer_desc">Staat SurfaceFlinger toe 3 framebuffers vast te houden in plaats van 2. Kan haperingen onder GPU-belasting verminderen.</string>
-    <string name="k2pf_bg_app_limit_title">Limiet achtergrond-apps (60)</string>
-    <string name="k2pf_bg_app_limit_desc">Vertelt de Qualcomm-procesbeheerder om tot 60 achtergrond-apps toe te staan voordat ze worden afgesloten. Standaard-Android is veel agressiever.</string>
-    <string name="k2pf_reboot_required">Herstart vereist</string>
-    <string name="k2pf_swappiness_owned_by_zram">Key2 Toolbox beheert swappiness via de ZRAM-module. BBProdFix-swappiness is uitgeschakeld — configureer dit in het ZRAM-scherm.</string>
-    <string name="k2pf_swappiness_current">Huidige waarde in BBProdFix service.sh: %1$s. Wijzigingen gelden bij volgende herstart.</string>
-    <string name="k2pf_swappiness_conservative">60 — Conservatief (aanbevolen)</string>
-    <string name="k2pf_swappiness_balanced">80 — Gebalanceerd</string>
-    <string name="k2pf_swappiness_aggressive">100 — Agressief</string>
-    <string name="desc_led_notify">Wijs een onbewerkte LED-kleur per app toe, rechtstreeks naar de LED-hardware geschreven - dit omzeilt LineageOS\'s eigen kleurkiezer voor het meldingslampje, waarvan de kleuren op dit apparaat niet nauwkeurig overkomen. Root en meldingstoegang vereist.</string>
-    <string name="led_notify_no_root">Root niet beschikbaar - LED-schrijfacties zullen mislukken.</string>
-    <string name="led_notify_no_led_device">Geen ondersteund LED-apparaat gevonden op deze ROM/kernel.</string>
-    <string name="led_notify_enable">LED Notify inschakelen</string>
-    <string name="led_notify_flash_while_on">Knipperen terwijl scherm aan is</string>
-    <string name="led_notify_flash_while_on_desc">Standaard uit - de LED onderdrukt zichzelf al zodra het scherm aan is, aangezien je er dan toch al naar kijkt.</string>
-    <string name="led_notify_flash_length">Knipperduur</string>
-    <string name="led_notify_multiple_active">Bij meerdere actieve meldingen</string>
-    <string name="led_notify_most_recent">Alleen de meest recente tonen</string>
-    <string name="led_notify_cycle_colors">Doorlopen door kleuren</string>
-    <string name="led_notify_assigned_count">%1$d van %2$d apps heeft een kleur toegewezen</string>
     <string name="extra_dim_activated">Extra dimmen geactiveerd</string>
     <string name="status_extra_dim_activated">Extra dimmen geactiveerd.</string>
     <string name="status_extra_dim_deactivated">Extra dimmen gedeactiveerd.</string>
@@ -386,8 +322,6 @@
     <string name="subtitle_chat_composer">Enter verzendt, Alt+Enter nieuwe regel in chat-apps</string>
     <string name="title_adblock">AdBlock</string>
     <string name="subtitle_adblock">Systemless hosts-gebaseerde advertentie- &amp; trackerblokkering</string>
-    <string name="title_denylist">Denylist-beheer</string>
-    <string name="subtitle_denylist">Beheer Magisk DenyList en Zygisk-Hide samen</string>
     <string name="title_location_idle">Locatie automatisch uitschakelen</string>
     <string name="subtitle_location_idle">Schakel Locatie uit bij inactiviteit</string>
     <string name="subtitle_battery_usage">Batterijschatting per app, gelezen uit het native stroommodel</string>
@@ -479,31 +413,8 @@
     <string name="adblock_update_status_error">Fout: %1$s</string>
 
     <!-- Denylist Manager -->
-    <string name="denylist_manage_title">Beheren vanuit K2TB</string>
-    <string name="denylist_manage_desc">Voegt apps toe aan/verwijdert ze uit Magisk\'s DenyList en de config van Zygisk-Hide samen. Laat uit als je deze onafhankelijk beheert (FolkPatch, APatch, HMA, enz.) - K2TB raakt geen van beide lijsten aan tenzij dit aan staat.</string>
-    <string name="denylist_no_magisk">Magisk niet gedetecteerd - alleen Zygisk-Hide wordt hier beheerd.</string>
-    <string name="denylist_magisk_not_enforced">Magisk\'s DenyList-handhaving staat momenteel globaal UIT - schakelaars hieronder voegen nog steeds vermeldingen toe/verwijderen ze, maar ze worden pas van kracht als de handhaving in Magisk wordt ingeschakeld.</string>
-    <string name="denylist_no_zygisk_hide">Zygisk-Hide niet gedetecteerd - alleen Magisk\'s DenyList wordt hier beheerd.</string>
-    <string name="denylist_hma_title">HMA-OSS</string>
-    <string name="denylist_hma_desc">Verbergen van app-lijst, verbergen van instellingen en spoofen van installatiebron worden apart beheerd in de eigen app van HMA-OSS.</string>
-    <string name="denylist_open">Openen</string>
-    <string name="denylist_magisk_label">Magisk</string>
-    <string name="denylist_zygisk_hide_label">Zygisk-Hide</string>
-    <string name="denylist_disabled_hint">Schakel \"%1$s\" hierboven in om je app-lijst te bekijken en te bewerken.</string>
 
     <!-- LED Notify Colors -->
-    <string name="led_notify_respect_dnd">Niet storen respecteren</string>
-    <string name="led_notify_respect_dnd_desc">Standaard aan. Onderdrukt de LED wanneer Niet storen is ingeschakeld.</string>
-    <string name="led_notify_respect_battery_saver">Batterijbesparing respecteren</string>
-    <string name="led_notify_respect_battery_saver_desc">Standaard aan. Onderdrukt de LED wanneer batterijbesparing actief is.</string>
-    <string name="led_notify_ack">Meldingsbevestiging</string>
-    <string name="led_notify_ack_desc">Standaard uit. Slaat het opnieuw knipperen over voor meldingen die je al op het vergrendelscherm hebt gezien.</string>
-    <string name="led_notify_min_importance">Minimale importantie om de LED te laten branden</string>
-    <string name="led_notify_min_importance_desc">Wijzig deze instelling als je spookoplichtingen van de LED hebt - waarschijnlijk door gedempte chats.</string>
-    <string name="led_notify_importance_any">Elke importantie</string>
-    <string name="led_notify_importance_low">Laag en hoger</string>
-    <string name="led_notify_importance_default">Standaard en hoger</string>
-    <string name="led_notify_importance_high">Alleen hoog</string>
 
     <!-- Settings tab (wave 2) -->
     <string name="settings_backup_restore">Back-up &amp; herstel</string>
@@ -525,7 +436,6 @@
     <string name="settings_backup_module_pin_keyboard">PIN-toetsenbord</string>
     <string name="settings_backup_module_nav_lock">Nav Lock</string>
     <string name="settings_backup_module_ime_block">ImeBlock</string>
-    <string name="settings_backup_module_led_notify">LED Notify</string>
     <string name="settings_backup_module_zram">ZRAM</string>
     <string name="settings_backup_module_adblock">AdBlock</string>
 
@@ -680,18 +590,6 @@
     <string name="gestures_sys_back_off">Systeemgebaar Terug onder deze strook uitschakelen</string>
     <string name="gestures_sys_back_off_desc">Het eigen Terug-gebaar van het systeem (gebarennavigatie) begint vanaf dezelfde rand en gaat samen met deze strook af. Zolang de strook op het scherm staat, is de gevoeligheid aan deze kant 0, en je waarde wordt hersteld zodra hij verdwijnt (vergrendelscherm, uitgesloten apps, dienst uit). Houd een Terug-actie op de strook, of een andere manier om terug te gaan.</string>
     <string name="recents_slim_blur_hint">De achtergrond is een vervaagd stilstaand beeld van het scherm, gemaakt bij het openen van Recent.</string>
-    <string name="title_call_proximity_sleep">Nabijheidsslaap bij gesprekken</string>
-    <string name="subtitle_call_proximity_sleep">Scherm uitschakelen bij nabijheid tijdens gesprekken</string>
-    <string name="desc_call_proximity_sleep">De nabijheidsschermuitschakeling van PowerManager werkt niet op dit apparaat: de Telefoon-app herkent dichtbij en veraf correct, maar het scherm gaat tijdens een gesprek nooit uit. Deze functie forceert direct de slaapstand zodra de sensor gedurende de gekozen wachttijd \"dichtbij\" meldt, zodat scherm en toetsenbord betrouwbaar uitgaan wanneer u de telefoon tegen uw oor houdt in plaats van allebei actief te blijven.</string>
-    <string name="call_proximity_sleep_debounce_label">Wachttijd voor het forceren van de slaapstand</string>
-    <string name="status_call_proximity_sleep_enabled">Nabijheidsslaap bij gesprekken ingeschakeld. Wachttijd: %1$d ms.</string>
-    <string name="status_call_proximity_sleep_disabled">Nabijheidsslaap bij gesprekken uitgeschakeld.</string>
-    <string name="title_pocket_kbd_lock">Toetsenbordvergrendeling op vergrendelscherm</string>
-    <string name="subtitle_pocket_kbd_lock">Fysiek toetsenbord uitschakelen terwijl het apparaat is vergrendeld</string>
-    <string name="desc_pocket_kbd_lock">Schakelt het fysieke toetsenbord uit terwijl het vergrendelscherm wordt getoond. De pijltjestoetsen van dit toetsenbord kunnen op het vergrendelscherm de focus verplaatsen en activeren wat is geselecteerd, ook de noodoproepknop, zonder het aanraakscherm te gebruiken. Dat kan in een zak een onbedoelde oproep veroorzaken. Vereist root.</string>
-    <string name="pocket_kbd_lock_pin_keyboard_note">Wordt automatisch overgeslagen zolang \"Vergrendelscherm-PIN op toetsenbord\" is ingeschakeld, zodat u nooit buitengesloten wordt van uw eigen ontgrendelmethode.</string>
-    <string name="status_pocket_kbd_lock_enabled">Toetsenbordvergrendeling op vergrendelscherm ingeschakeld.</string>
-    <string name="status_pocket_kbd_lock_disabled">Toetsenbordvergrendeling op vergrendelscherm uitgeschakeld.</string>
     <string name="desc_zygisk_detach">Koppelt gekozen apps los van de Play Store, zodat deze ze niet meer bijwerkt ondanks je instelling voor automatisch bijwerken. Inschakelen installeert de module zygisk-detach (een Zygisk-hook op libbinder); kies hieronder de apps die moeten worden losgekoppeld. Uitschakelen deactiveert de module, maar behoudt je lijst. Root en Zygisk vereist. Het installeren, in- of uitschakelen van de module werkt pas na een herstart, terwijl wijzigingen in de lijst direct gelden zodra de Play Store opnieuw start.</string>
     <string name="recents_slim_appearance_section">Uiterlijk</string>
     <string name="recents_slim_scrim_color">Achtergrondkleur</string>
@@ -817,20 +715,14 @@
     <string name="battery_meter_ma_desc">Schakel dit in als het vermogen 1000 keer te klein of te groot lijkt: sommige kernels melden milliampère waar Android microampère verwacht.</string>
 
     <!-- Font Pack -->
-    <string name="title_font_pack">Lettertypepakket</string>
-    <string name="subtitle_font_pack">Systeemlettertypen in BlackBerry-stijl uit een map op de telefoon</string>
-    <string name="font_pack_folder">Lettertypemap: %1$s</string>
-    <string name="font_pack_found">Gevonden lettertypen in de map: %1$d van %2$d</string>
-    <string name="font_pack_missing">Ontbreken voor het interfacelettertype: %1$s</string>
-    <string name="font_pack_state_active">Actief: de lettertypen zijn gekoppeld</string>
-    <string name="font_pack_state_pending">Voorbereid: herstart om de wijziging toe te passen</string>
-    <string name="font_pack_state_off">Niet geïnstalleerd</string>
-    <string name="font_pack_state_disabled">Geïnstalleerd maar uitgeschakeld</string>
-    <string name="font_pack_apply">Lettertypen toepassen</string>
-    <string name="font_pack_remove">Verwijderen</string>
-    <string name="font_pack_status_applied">Lettertypen voorbereid. Herstart om ze toe te passen.</string>
-    <string name="font_pack_status_removed">Module verwijderd. Herstart om terug te gaan naar de standaardlettertypen.</string>
-    <string name="font_pack_status_toggled">Gewijzigd. Herstart om het toe te passen.</string>
-    <string name="font_pack_status_error">De lettertypen konden niet worden toegepast: %1$s</string>
-    <string name="desc_font_pack">Bewaart in een module een privékopie van de systeemlettertypen, aangevuld met de BlackBerry-lettertypen uit de map, en koppelt die bij het opstarten over /system/fonts (deze APatch koppelt de bestanden van een module niet zelf). De lettertypeconfiguratie van de ROM wordt aangepast, niet vervangen. Kopieer de .ttf-bestanden naar de map (BBAlphaSans, BBAlphaSansBold en BBAlphaSansItalic zijn vereist; de sets Condensed, Serif en Mono zijn optioneel), tik op Toepassen en herstart. Er is ongeveer 100 MB nodig. Als de telefoon twee keer achter elkaar niet klaar is met opstarten, schakelt de module zichzelf uit; je kunt hem ook hier of in de modulelijst verwijderen.</string>
+    <string name="mglru_title">MGLRU (Multi-Gen LRU)</string>
+    <string name="desc_mglru">Multi-Generational LRU is een nieuwer algoritme voor het terugwinnen van pagina\'s, teruggeporteerd naar deze kernel, bedoeld om betere keuzes te maken over wat wordt verwijderd bij weinig geheugen. De ROM laat het uit omdat het effect op prestaties en accu niet is beoordeeld; er is niet bekend dat het iets kapotmaakt. De keuze wordt opgeslagen in persist.vendor.key2.mglru.enabled, direct toegepast en blijft behouden na een herstart.</string>
+    <string name="mglru_live_state">Kernelstatus: %1$s</string>
+    <string name="mglru_state_on">Aan</string>
+    <string name="mglru_state_off">Uit</string>
+    <string name="status_mglru_on">MGLRU ingeschakeld.</string>
+    <string name="status_mglru_off">MGLRU uitgeschakeld.</string>
+    <string name="status_mglru_failed">De kernel heeft de wijziging niet geaccepteerd.</string>
+    <string name="recents_grid_anim_title">Snelheid van de overzichtsanimatie</string>
+    <string name="recents_grid_anim_desc">Duur van de overzichtsanimaties als percentage van normaal; minder is sneller. Schaalt de animatorduur van de launcher (overzicht openen, apps daar starten en verwijderen) bovenop de animatieschaal van het systeem. Geldt bij de volgende keer dat het overzicht opent.</string>
 </resources>

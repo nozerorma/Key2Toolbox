@@ -74,10 +74,6 @@ sealed class Screen(
         R.string.title_adblock, R.string.subtitle_adblock,
         listOf(AccessType.ROOT)
     )
-    data object DenylistManager : Screen(
-        R.string.title_denylist, R.string.subtitle_denylist,
-        listOf(AccessType.ROOT)
-    )
     data object Zram : Screen(
         R.string.title_zram, R.string.subtitle_zram,
         listOf(AccessType.ROOT)
@@ -92,10 +88,6 @@ sealed class Screen(
     )
     data object ExtraDim : Screen(
         R.string.title_extra_dim, R.string.subtitle_extra_dim,
-        listOf(AccessType.ROOT)
-    )
-    data object FontPack : Screen(
-        R.string.title_font_pack, R.string.subtitle_font_pack,
         listOf(AccessType.ROOT)
     )
     data object Recents : Screen(
@@ -113,18 +105,6 @@ sealed class Screen(
     data object Wifi5g : Screen(
         R.string.title_wifi5g, R.string.subtitle_wifi5g,
         listOf(AccessType.ROOT)
-    )
-    data object PlayStoreTagger : Screen(
-        R.string.title_play_store_tagger, R.string.subtitle_play_store_tagger,
-        listOf(AccessType.ROOT)
-    )
-    data object K2PF : Screen(
-        R.string.title_k2pf, R.string.subtitle_k2pf,
-        listOf(AccessType.ROOT)
-    )
-    data object LedNotify : Screen(
-        R.string.title_led_notify, R.string.subtitle_led_notify,
-        listOf(AccessType.ROOT, AccessType.NOTIFICATION)
     )
     data object BatteryUsage : Screen(
         R.string.title_battery_usage, R.string.subtitle_battery_usage,
@@ -155,14 +135,6 @@ sealed class Screen(
     )
     data object GmsSensorGuard : Screen(
         R.string.title_gms_sensor_guard, R.string.subtitle_gms_sensor_guard,
-        listOf(AccessType.ROOT)
-    )
-    data object CallProximitySleep : Screen(
-        R.string.title_call_proximity_sleep, R.string.subtitle_call_proximity_sleep,
-        listOf(AccessType.ROOT)
-    )
-    data object PocketKeyboardLock : Screen(
-        R.string.title_pocket_kbd_lock, R.string.subtitle_pocket_kbd_lock,
         listOf(AccessType.ROOT)
     )
     data object TickerNotifications : Screen(
